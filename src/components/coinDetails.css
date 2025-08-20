@@ -1,0 +1,93 @@
+.coin-detail {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 30px 20px;
+}
+
+.time {
+  font-weight: bold;
+}
+
+.coin-image img {
+  margin-top: 30px;
+}
+
+.coin-name {
+  font-weight: bold;
+  font-size: 25px;
+  margin-top: 35px;
+}
+
+.coin-price {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.coin-profit {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.market-rank {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.coin-desc {
+  margin-top: 20px;
+  width: 20rem;
+}
+
+.btn button {
+  height: 2rem;
+  background-color: orange;
+  border: none;
+  width: 5rem;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* Chart ka wrapper */
+.chart-container {
+  margin-top: 5rem;
+  width: 40rem;
+  height: 25rem;
+}
+
+/* ✅ Mobile Responsive */
+@media only screen and (max-width: 768px) {
+  .coin-detail {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+
+  .coin-desc {
+    width: 100%;
+    text-align: center;
+    padding: 0 1rem;
+  }
+
+  .chart-container {
+    width: 100%;       /* full width */
+    max-width: 100%;   /* avoid overflow */
+    height: 300px;     /* fixed height for mobile */
+  }
+
+  .coin-info {
+    width: 100%;
+    text-align: center;
+  }
+  .coin-profit{
+    justify-content: center;
+  }
+}

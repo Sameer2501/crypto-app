@@ -1,0 +1,129 @@
+/* Search bar */
+.search-bar {
+  position: relative;
+  z-index: 10; 
+  margin: 5rem auto 2rem; /* below navbar */
+  width: 300px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+}
+
+/* Buttons */
+.btns {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.btns button {
+  height: 2.5rem;
+  width: 6rem;
+  background-color: orange;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Coins container */
+.coins-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem 2rem;
+}
+
+/* Individual card */
+.ex-cards {
+  display: flex;
+  flex-direction: column; /* vertical by default */
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: #1e1e1e;
+  color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 180px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.ex-cards:hover {
+  transform: scale(1.05);
+}
+
+.ex-cards .image img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.name, .price, .rank {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+/* Desktop layout: horizontal cards with more spacing */
+@media only screen and (min-width: 769px) {
+  .ex-cards {
+    flex-direction: row;
+    width: 90%;
+    max-width: 700px;
+    justify-content: space-evenly;
+    text-align: center;
+  }
+
+  .name, .price, .rank {
+    width: 6rem;
+    margin: 0 1rem;
+  }
+
+  .search-bar {
+    margin-top: 6rem;
+    width: 400px;
+  }
+
+  .btns {
+    justify-content: flex-start;
+    margin-left: 12rem;
+  }
+}
+
+/* Mobile adjustments */
+@media only screen and (max-width: 768px) {
+  .search-bar {
+    margin-top: 4.5rem; /* below navbar */
+    width: 90%;
+  }
+
+  .btns {
+    justify-content: center;
+    margin-left: 0;
+    gap: 1rem;
+  }
+
+  .coins-container {
+    flex-direction: column;
+    align-items: stretch; /* yahan pe change */
+    width: 100%;
+    padding: 0 1rem; /* thoda side spacing */
+  }
+
+  .ex-cards {
+    width: 100%; /* full width */
+    margin-bottom: 1rem;
+    border-radius: 12px;
+    box-sizing: border-box;
+  }
+}
